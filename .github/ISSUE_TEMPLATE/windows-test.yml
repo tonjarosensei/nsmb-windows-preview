@@ -1,0 +1,18 @@
+name: Windows test or bug report
+description: Share a build, boot, gameplay, controls, or save/reload result.
+title: "[Windows] "
+body:
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and hardware
+      description: Include Windows version, CPU, GPU and input device if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What passed or failed?
+      description: Include the preview version, the last successful step, and what you observed. Do not attach ROMs, saves, generated code, binaries, or unredacted logs.
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+# Credits and scope
+
+Tonjaro (TJS) maintains this Windows build workflow and documented the local tests, with AI assistance. [guimaraf/newm-ds-recomp](https://github.com/guimaraf/newm-ds-recomp/tree/d6199db8ff47dcb1889be00ca27c8b7dbd5ac2ed) is the upstream title recompilation and supplies the source required to build locally. See its credits and component notices for its framework and dependencies. [RetroPortingToolKit/ndsrecomp](https://github.com/RetroPortingToolKit/ndsrecomp) provides the underlying recompiler/runtime lineage, and [NSMB-Decomp](https://github.com/NSMB-Decomp/nsmb) provides decompilation research.
+
+This archive contains only our scripts and documents. It does not redistribute upstream source archives, ROMs, retail BIOS or firmware, extracted game assets, generated game code, or a compiled executable. Dependencies are obtained separately; no rights are granted for those components or original game content. New Super Mario Bros. is Nintendo's game. This preview is unofficial and for noncommercial testing.
